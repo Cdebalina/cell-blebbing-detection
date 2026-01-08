@@ -1,0 +1,2 @@
+A YOLOv5 object detection model is used for this run to recognise cellar blebbing in microscopy images.
+This image detection model identifies potential bleb regions around cells and draws boxes around them with a confidence score. A low confidence threshold score was set to avoid missing true blebs. 

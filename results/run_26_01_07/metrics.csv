@@ -1,0 +1,5 @@
+image_name,confidence,bleb_detected
+example_01.png,0.32,yes
+example_02.png,0.18,yes
+example_03.png,0.05,no
+

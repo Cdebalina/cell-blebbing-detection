@@ -1,0 +1,6 @@
+model: yolov5
+confidence_threshold: 0.1
+iou_threshold: 0.45
+image_size: 640
+description: YOLOv5-based detection of cellular blebbing
+

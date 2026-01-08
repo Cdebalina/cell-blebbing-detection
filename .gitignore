@@ -1,0 +1,15 @@
+# Raw data
+data/
+videos/
+
+# YOLO outputs
+runs/
+*.pt
+
+# Cluster logs
+slurm-*.out
+*.log
+
+# OS files
+.DS_Store
+
